@@ -1,3 +1,4 @@
+
 # Mission: test the app as a real new user
 
 You are a QA tester playing ONE persona (find yours in personas.json with the
@@ -61,3 +62,18 @@ Write both files with the Write tool (writing through the shell is blocked).
    - The persona's opinion in their own words: would they keep the app? score /10.
 2. `results/<persona>/findings.json`:
    `{"score": 7, "issues": [{"title": "...", "severity": "major", "screen": "Sign-up", "screens": ["05", "06"]}]}`
+
+
+## Sunshine-specific instructions
+
+Use clearly fictional answers only. Never enter real personal details, email addresses, phone numbers, passwords, or customer data.
+
+The app creates an anonymous Supabase user and may save onboarding answers. Use made-up answers only.
+
+Do not start a trial, purchase a subscription, or enter Apple ID or payment details. Inspect and report the paywall, and dismiss only if a free option exists. If it blocks progress, report that and stop there.
+
+Follow your persona’s goal: Nia checks onboarding and the paywall; Mara checks the personalized affirmation preview; Talia checks alarm and sound setup; Diane checks large-text readability and permissions.
+
+Grant simulator permissions only when needed for the persona’s goal, and note what the app requests and what happens.
+
+Do not change app code or access user/customer records. Write only the required reports under results/<persona>/.
