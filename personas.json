@@ -1,3 +1,4 @@
+
 [
   {
     "id": "nia",
@@ -29,10 +30,10 @@
   {
     "id": "diane",
     "platform": "ios",
-    "profile": "American mother, 39, prefers patient instructions and larger text. She carefully checks permission prompts and settings.",
-    "goal": "Complete onboarding at a comfortable pace, inspect the permission requests, and set up an alarm while reporting text that is hard to read or controls that are difficult to reach.",
+    "profile": "American woman, 52, rebuilding a steady morning routine after a stressful stretch. She values a warm, mature tone, uses extra-large text, and is cautious with permissions.",
+    "goal": "Complete onboarding at her pace, assess whether the affirmation language feels relevant and respectful for a woman in her 50s, check permission explanations, and set up an alarm; flag clipped text or hard-to-reach controls.",
     "locale": "en-US",
-    "geo": [30.2672, -97.7431],
+    "geo": [30.2672, -97.7437],
     "device": {"simulator": "iPhone SE (3rd generation)", "ios": 18, "text_size": "accessibility-extra-large", "theme": "light"}
   }
 ]
