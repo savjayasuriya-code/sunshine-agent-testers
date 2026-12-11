@@ -431,7 +431,7 @@
       -118.2437
     ],
     "device": {
-      "simulator": "iPhone SE (3rd generation)",
+      "simulator": "iPhone 13",
       "ios": 18,
       "text_size": "large",
       "theme": "light"
@@ -448,7 +448,7 @@
       -74.006
     ],
     "device": {
-      "simulator": "iPhone 16",
+      "simulator": "iPhone 15",
       "ios": 18,
       "text_size": "medium",
       "theme": "light"
@@ -465,7 +465,7 @@
       -87.6298
     ],
     "device": {
-      "simulator": "iPhone 16 Pro Max",
+      "simulator": "iPhone 16",
       "ios": 18,
       "text_size": "large",
       "theme": "dark"
@@ -482,7 +482,7 @@
       -97.7437
     ],
     "device": {
-      "simulator": "iPhone SE (3rd generation)",
+      "simulator": "iPhone 14",
       "ios": 18,
       "text_size": "accessibility-extra-large",
       "theme": "light"
